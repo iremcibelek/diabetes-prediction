@@ -63,7 +63,7 @@ Uygulamayı kendi bilgisayarınızda çalıştırmak için aşağıdaki adımlar
 
 ---
 
-## ⚠️ UYARI
+## ⚠️ Uyarı
 Bu uygulama **Gazi Üniversitesi Teknoloji Fakültesi Bilgisayar Mühendisliği Bölümü - BMT 436 Yapay Zekaya Giriş** dersi kapsamında eğitim amaçlı geliştirilmiştir. Üretilen tahminler kesin tıbbi tanı veya tedavi tavsiyesi niteliği taşımaz.
 
 ---
